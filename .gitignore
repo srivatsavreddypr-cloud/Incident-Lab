@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+artifacts/*.sqlite*
+artifacts/model.pkl
+node_modules/
+build/
+*.egg-info/
+
+# Training snapshots can be regenerated; keep reports and final artifacts deliberately.
+ml/experiments/
+shopping/.local/
+shopping/runtime/

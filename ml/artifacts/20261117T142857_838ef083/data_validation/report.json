@@ -1,0 +1,23 @@
+{
+  "valid": true,
+  "errors": [],
+  "splits": {
+    "train": {
+      "episodes": 350,
+      "faulty": 250,
+      "healthy": 100
+    },
+    "validation": {
+      "episodes": 105,
+      "faulty": 75,
+      "healthy": 30
+    },
+    "test": {
+      "episodes": 140,
+      "faulty": 100,
+      "healthy": 40
+    }
+  },
+  "split_unit": "whole incident",
+  "drift_note": "Test severity is intentionally shifted; no production drift claim."
+}

@@ -1,0 +1,5 @@
+2026-11-17 19:58:57,682 INFO Starting data_ingestion
+2026-11-17 19:58:58,592 INFO Starting data_validation
+2026-11-17 19:58:58,746 INFO Starting data_transformation
+2026-11-17 19:58:59,036 INFO Starting model_trainer
+2026-11-17 19:59:03,048 INFO Completed

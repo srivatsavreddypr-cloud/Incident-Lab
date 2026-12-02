@@ -1,0 +1,7 @@
+{
+  "name": "incident-lab-ui-tests",
+  "private": true,
+  "description": "Optional DOM integration tests; dashboard runtime needs no Node dependencies",
+  "scripts": { "test:ui": "node tests/ui-smoke.cjs" },
+  "devDependencies": { "jsdom": "29.1.1" }
+}

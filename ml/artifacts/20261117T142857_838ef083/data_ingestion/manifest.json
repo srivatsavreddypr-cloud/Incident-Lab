@@ -1,0 +1,18 @@
+{
+  "generator": "incidentlab.simulator",
+  "seed": 71,
+  "splits": {
+    "train": {
+      "episodes": 350,
+      "sha256": "0808e1f050c36e112f31751a3fb15288161576619e4aa1072c705448bf07bc64"
+    },
+    "validation": {
+      "episodes": 105,
+      "sha256": "b333cf84db459848c8ffd912cb1ae8302ac2a7e9c5ea8ec4ec83210bdd1c304d"
+    },
+    "test": {
+      "episodes": 140,
+      "sha256": "645c48588026f97aac649a828759898fcef53e65b9d1c35d42029f1d0adca51b"
+    }
+  }
+}

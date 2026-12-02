@@ -1,0 +1,7 @@
+{
+  "status": "completed",
+  "classifier": "gaussian_nb",
+  "detector": "local_outlier_factor",
+  "model": "/Users/srivatsavreddy/Documents/Codex/2026-11-17/wh/outputs/incident-lab/ml/artifacts/20261117T142857_838ef083/model_trainer/model.joblib",
+  "report": "/Users/srivatsavreddy/Documents/Codex/2026-11-17/wh/outputs/incident-lab/ml/artifacts/20261117T142857_838ef083/model_trainer/comparison.json"
+}

@@ -1,0 +1,22 @@
+{
+  "features": [
+    "delta_latency_ms",
+    "delta_error_rate",
+    "delta_cpu_pct",
+    "delta_memory_pct",
+    "delta_pool_pct",
+    "child_latency_delta",
+    "parent_latency_delta",
+    "recent_deploy",
+    "latency_slope"
+  ],
+  "delta_scale": [
+    15.0,
+    0.015,
+    15.0,
+    15.0,
+    20.0
+  ],
+  "fit_scope": "training split only",
+  "inference": "Use full model bundle; do not apply this inspection scaler twice."
+}
